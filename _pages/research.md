@@ -31,6 +31,8 @@ Within the QSMol programme, these experiments form a crucial step in establishin
         <li data-target="#carousel" data-slide-to="9"></li>
         <li data-target="#carousel" data-slide-to="10"></li>
         <li data-target="#carousel" data-slide-to="11"></li>
+        <li data-target="#carousel" data-slide-to="12"></li>
+        <li data-target="#carousel" data-slide-to="13"></li>
     </ol>
 
     <!-- Items -->
@@ -54,7 +56,7 @@ Within the QSMol programme, these experiments form a crucial step in establishin
             <img src="{{ site.url }}{{ site.baseurl }}/images/research/231030_centre_for_cold_matter_044.jpg" alt="Research image" />
         </div>
         <div class="item">
-            <img src="{{ site.url }}{{ site.baseurl }}/images/research/nacs.JPG" alt="Research image" />
+            <img src="{{ site.url }}{{ site.baseurl }}/images/research/nacs.jpg" alt="Research image" />
         </div>
         <div class="item">
             <img src="{{ site.url }}{{ site.baseurl }}/images/research/231030_centre_for_cold_matter_024.jpg" alt="Research image" />
@@ -70,6 +72,12 @@ Within the QSMol programme, these experiments form a crucial step in establishin
         </div>
         <div class="item">
             <img src="{{ site.url }}{{ site.baseurl }}/images/research/231030_centre_for_cold_matter_127.jpg" alt="Research image" />
+        </div>
+        <div class="item">
+            <img src="{{ site.url }}{{ site.baseurl }}/images/research/Arpita.jpg" alt="Research image" />
+        </div>
+        <div class="item">
+            <img src="{{ site.url }}{{ site.baseurl }}/images/research/Satvika.jpg" alt="Research image" />
         </div>
     </div>
   <a class="left carousel-control" href="#carousel" role="button" data-slide="prev">
