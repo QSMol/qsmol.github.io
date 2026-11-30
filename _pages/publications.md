@@ -69,6 +69,17 @@ permalink: /publications
 
 <p> &nbsp; </p>
 
+## Earlier relevant publications
+
+{% for publi in site.data.publist_earlier %}
+
+  {{ publi.title }} <br />
+  <em>{{ publi.authors }} </em><br /><a href="{{ publi.link.url }}">{{ publi.link.display }}</a>
+
+{% endfor %}
+
+<p> &nbsp; </p>
+
 <!-- ## PhD theses
 
 {% assign combined_members = site.data.team_members | concat: site.data.alumni %}

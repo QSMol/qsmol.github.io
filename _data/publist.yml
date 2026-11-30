@@ -1,10 +1,42 @@
-- title: "Hyperfine-resolved optical spectroscopy of ultracold <sup>87</sup>Rb<sup>133</sup>Cs molecules: the b<sup>3</sup>Π<sub>0</sub> metastable state"
-  authors: Arpita Das, Albert Li Tao, Luke M. Fernley, Fritz von Gierke, Philip D. Gregory, Simon L. Cornish, Jeremy M. Hutson, Romain Vexiau, Olivier Dulieu
+- title: "Ultracold polar molecules for quantum science and technology"
+  authors: Philip D. Gregory, Simon L. Cornish
   link:
-    url: https://doi.org/10.1103/yfs9-gghp
-    display: _Phys. Rev. Research_ **8**, 023005 (2026)
+    url: https://doi.org/10.1080/00107514.2026.2738291
+    display: _Contemp. Phys._ (2026)
   highlight: 0
-  lab: rbcs
+  lab: microscope
+
+- title: "Experiments with interacting ultracold polar molecules"
+  authors: Philip D. Gregory, Jonathan M. Mortlock, Daniel K. Ruttley, Simon L. Cornish
+  link:
+    url: https://arxiv.org/abs/2607.25519
+    display: arXiv:2607.25519 (2026)
+  highlight: 0
+  lab: microscope
+
+- title: "A coherent quantum interface between a neutral atom and a polar molecule"
+  authors: Daniel K. Ruttley, Tom R. Hepworth, Juan M. García-Garrido, Caleb J. H. Rich, Rosario González-Férez, Alexander Guttridge, Simon L. Cornish
+  link:
+    url: https://arxiv.org/abs/2607.15976
+    display: arXiv:2607.15976 (2026)
+  highlight: 0
+  lab: tweezers
+
+- title: "Probing topological edge states in a molecular synthetic dimension"
+  authors: Adarsh P. Raghuram, Francesca M. Blondell, Jonathan M. Mortlock, Benjamin P. Maddox, Sohail Dasgupta, Holly A. J. Middleton-Spencer, Kaden R. A. Hazzard, Hannah M. Price, Philip D. Gregory, Simon L. Cornish
+  link:
+    url: https://arxiv.org/abs/2604.00745
+    display: arXiv:2604.00745 (2026)
+  highlight: 0
+  lab: microscope
+
+- title: "Isolated quantum-state networks in ultracold molecules"
+  authors: Tom R. Hepworth, Simon L. Cornish, Philip D. Gregory
+  link:
+    url: https://doi.org/10.1038/s42005-026-02811-4
+    display: _Commun. Phys._ (2026)
+  highlight: 0
+  lab: tweezers
 
 - title: "Tuning interactions between static-field-shielded polar molecules with microwaves"
   authors: Christopher J. Ho, Joy Dutta , Bijit Mukherjee, Jeremy M. Hutson, and Michael R. Tarbutt
@@ -14,12 +46,19 @@
   highlight: 0
   lab: Imperial
 
+- title: "Hyperfine-resolved optical spectroscopy of ultracold <sup>87</sup>Rb<sup>133</sup>Cs molecules: the b<sup>3</sup>Π<sub>0</sub> metastable state"
+  authors: Arpita Das, Albert Li Tao, Luke M. Fernley, Fritz von Gierke, Philip D. Gregory, Simon L. Cornish, Jeremy M. Hutson, Romain Vexiau, Olivier Dulieu
+  link:
+    url: https://doi.org/10.1103/yfs9-gghp
+    display: _Phys. Rev. Research_ **8**, 023005 (2026)
+  highlight: 0
+  lab: rbcs
+
 - title: "Multi-state detection and spatial addressing in a microscope for ultracold molecules"
   authors: Jonathan M. Mortlock, Adarsh P. Raghuram, Benjamin P. Maddox, Philip D. Gregory, Simon L. Cornish
   link:
     url: https://doi.org/10.1038/s41467-025-67212-7
-    display: 
+    display: _Nat. Commun._ **17**, 518 (2026)
   highlight: 0
-  lab: QSMol
-
+  lab: microscope
 
