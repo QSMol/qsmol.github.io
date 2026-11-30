@@ -1,3 +1,19 @@
+- title: "Fast, parallel, three-dimensional rearrangement of atom arrays using superpositions of elementary holograms"
+  authors: D. J. Hoare, P. Dunniece, J. Rodewald, K. K. Voges, M. R. Tarbutt
+  link:
+    url: https://arxiv.org/abs/2610.21609
+    display: arXiv:2610.21609 (2026)
+  highlight: 0
+  lab: Imperial
+
+- title: "How many photons can a molecule scatter before its coherence is lost?"
+  authors: M. R. Tarbutt
+  link:
+    url: https://arxiv.org/abs/2609.33475
+    display: arXiv:2609.33475 (2026)
+  highlight: 0
+  lab: Imperial
+
 - title: "Ultracold polar molecules for quantum science and technology"
   authors: Philip D. Gregory, Simon L. Cornish
   link:
@@ -5,6 +21,14 @@
     display: _Contemp. Phys._ (2026)
   highlight: 0
   lab: microscope
+
+- title: "Near-deterministic loading of molecular arrays by microwave-assisted collisions"
+  authors: Etienne F. Walraven, Kang Feng, Jonas Rodewald, Michael R. Tarbutt, Tijs Karman
+  link:
+    url: https://arxiv.org/abs/2607.25783
+    display: arXiv:2607.25783 (2026)
+  highlight: 0
+  lab: Imperial
 
 - title: "Experiments with interacting ultracold polar molecules"
   authors: Philip D. Gregory, Jonathan M. Mortlock, Daniel K. Ruttley, Simon L. Cornish
@@ -25,8 +49,8 @@
 - title: "Probing topological edge states in a molecular synthetic dimension"
   authors: Adarsh P. Raghuram, Francesca M. Blondell, Jonathan M. Mortlock, Benjamin P. Maddox, Sohail Dasgupta, Holly A. J. Middleton-Spencer, Kaden R. A. Hazzard, Hannah M. Price, Philip D. Gregory, Simon L. Cornish
   link:
-    url: https://arxiv.org/abs/2604.00745
-    display: arXiv:2604.00745 (2026)
+    url: https://doi.org/10.1038/s41467-026-79032-4
+    display: _Nat. Commun._ (2026)
   highlight: 0
   lab: microscope
 
@@ -39,7 +63,7 @@
   lab: tweezers
 
 - title: "Tuning interactions between static-field-shielded polar molecules with microwaves"
-  authors: Christopher J. Ho, Joy Dutta , Bijit Mukherjee, Jeremy M. Hutson, and Michael R. Tarbutt
+  authors: Christopher J. Ho, Joy Dutta, Bijit Mukherjee, Jeremy M. Hutson, Michael R. Tarbutt
   link:
     url: https://doi.org/10.1103/2td6-pcvk
     display: _Phys. Rev. Research_ **8**, 023087 (2026)
