@@ -16,7 +16,7 @@ Past and upcoming programme grant events are listed here.
 ### Annual Meeting QSMol + QQQS Meeting
 _5th-8th January 2027 - Birmingham_
 
-More information to follow...
+See the event website: [Quantum Simulation and Many-Body Physics with Ultracold Atoms and Molecules](https://atoms-molecules-bham2027.github.io/Meeting-Website/index.html)
 
 
 
@@ -26,16 +26,6 @@ More information to follow...
 _14th-17th September 2026 - Durham_
 
 See the event website at [https://nfqesm.iqc.uwaterloo.ca/](https://nfqesm.iqc.uwaterloo.ca/)
-
-Registration is now open [here](https://pay.durham.ac.uk/event-durham/new-frontiers-in-quantum-enhanced-sensing-and-metrology).
-
-<br>
-_Important Dates_
-
-Submission deadline: 20th July.
-
-Registration deadline: 17th August
-
 
 
 <br>
